@@ -18,6 +18,7 @@ local LocalPlayer = Players.LocalPlayer
 --   "Modern"   = icy cyan/white accent with a resize-aware soft outer aura
 --   "Contrast" = toxic maroon with lime/red accents
 --   "Script" = emerald forest / cyber theme based on the supplied HTML
+--   "Orbit" = orbital space theme with planets, stars, nebula, and UI shockwaves
 local PALETTES = {
     Modern = {
         -- CyanSpace: deep midnight surfaces with bright cyan glass-like accents.
